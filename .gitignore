@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Virtual env
+venv/
+ENV/
+env/
+.venv/
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# Logs
+*.log
+
+# Dados locais
+/data/backups/
+*.bak
+*.tmp
+
+# Sistema
+.DS_Store
+Thumbs.db
